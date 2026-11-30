@@ -1,4 +1,4 @@
-num=10
+num=15
 count=0
 while num>0:
 
