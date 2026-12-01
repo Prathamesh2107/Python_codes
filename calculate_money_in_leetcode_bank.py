@@ -1,4 +1,4 @@
-n=30
+n=15
 temp = 0
 
 for i in range(n):
