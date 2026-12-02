@@ -1,4 +1,4 @@
-n=246
+n=73
 
 Sum=0
 Product=1
