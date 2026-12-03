@@ -1,4 +1,4 @@
-n=2372
+n=4
 
 Sum=0
 Product=1
