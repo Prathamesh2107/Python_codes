@@ -1,4 +1,4 @@
-num = 2378
+num = 3272
 
 temp=0
 while num >0:
