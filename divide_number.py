@@ -1,4 +1,4 @@
-num = 7839
+num = 73
 num1 = num
 
 temp=0
