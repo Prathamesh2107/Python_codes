@@ -1,4 +1,4 @@
-num = 53792
+num = 2783
 num1 = num
 
 temp=0
