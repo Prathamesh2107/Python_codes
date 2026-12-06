@@ -1,5 +1,5 @@
-low = 9
-high = 8
+low = 3
+high = 10
 
 count = 0
 
