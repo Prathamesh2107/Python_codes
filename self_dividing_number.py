@@ -1,5 +1,5 @@
 left = 1
-right = 22
+right = 15
 temp=[]
 for i in range(left,right+1):
   n=i
