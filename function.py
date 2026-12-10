@@ -1,6 +1,6 @@
 def add(a, b):
     return a + b
-result=add(10, 20)
+result=add(56, 38)
 print(result)
 
 def subtract(a, b):
