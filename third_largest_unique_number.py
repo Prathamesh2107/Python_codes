@@ -1,4 +1,4 @@
-numbers = [10, 45, 20, 89, 67, 89, 34, 45]
+numbers = [10, 45, 20, 85, 67, 89, 34, 45]
 
 unique = list(set(numbers))
 unique.sort(reverse=True)
