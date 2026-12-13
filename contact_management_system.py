@@ -21,6 +21,6 @@ add_contact("Rahul", "9876543210")
 add_contact("Amit", "9876501234")
 
 search_contact("Rahul")
-delete_contact("Amit")
+
 
 print(contacts)
