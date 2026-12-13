@@ -17,10 +17,10 @@ def delete_contact(name):
     else:
         print("Contact Not Found")
 
-add_contact("Rahul", "9876543210")
-add_contact("Amit", "9876501234")
+add_contact("Rohit", "8382636287")
+add_contact("Varad", "8927743992")
 
-search_contact("Rahul")
-
+search_contact("Rohit")
+delete_contact("Amit")
 
 print(contacts)
