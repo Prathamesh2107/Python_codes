@@ -1,4 +1,4 @@
-words = ["abc", "bcd", "abcd"]
+words = ["abc", "abd", "abcd"]
 
 d = {}
 
