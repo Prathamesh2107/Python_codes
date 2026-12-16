@@ -5,7 +5,7 @@ characters = string.ascii_letters + string.digits + "!@#$%&*"
 
 password = ""
 
-for i in range(12):
+for i in range(5):
     password += random.choice(characters)
 
 print("Generated Password:", password)
