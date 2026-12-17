@@ -16,7 +16,7 @@ for i in range(len(matrix1)):
 
     for j in range(len(matrix1[0])):
 
-        row.append(matrix1[i][j] - matrix2[i][j])
+        row.append(matrix1[i][j] * matrix2[i][j])
 
     result.append(row)
 
