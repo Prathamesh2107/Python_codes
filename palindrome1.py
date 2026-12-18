@@ -1,4 +1,4 @@
-s = "A man, a plan: 123, prath"
+s = "A man, a plan: 123, prath=210703"
 
 new_s = ""
 
