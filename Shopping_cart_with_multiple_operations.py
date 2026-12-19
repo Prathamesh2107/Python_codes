@@ -16,8 +16,8 @@ def calculate_bill():
     print("Total Bill:", total)
 
 add_product("Laptop", 60000)
-add_product("Mouse", 700)
-add_product("Keyboard", 1000)
+add_product("Mouse", 1000)
+add_product("Keyboard", 2000)
 
 remove_product("Mouse")
 
