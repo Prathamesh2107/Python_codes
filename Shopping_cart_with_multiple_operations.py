@@ -15,9 +15,9 @@ def calculate_bill():
     total = sum(cart.values())
     print("Total Bill:", total)
 
-add_product("Laptop", 50000)
-add_product("Mouse", 500)
-add_product("Keyboard", 1500)
+add_product("Laptop", 60000)
+add_product("Mouse", 700)
+add_product("Keyboard", 1000)
 
 remove_product("Mouse")
 
