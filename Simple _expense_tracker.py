@@ -14,9 +14,9 @@ def show_expenses():
     print("Total Expenses:", total)
 
 
-add_expense("Food", 600)
-add_expense("Travel", 700)
-add_expense("Shopping", 1500)
+add_expense("Food", 2000)
+add_expense("Travel", 600)
+add_expense("Shopping", 500)
 add_expense("Room Rent", 3500)
 
 show_expenses()
