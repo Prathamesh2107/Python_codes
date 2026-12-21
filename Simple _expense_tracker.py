@@ -1,0 +1,21 @@
+expenses = []
+
+def add_expense(category, amount):
+    expenses.append((category, amount))
+
+def show_expenses():
+
+    total = 0
+
+    for category, amount in expenses:
+        print(category, ":", amount)
+        total += amount
+
+    print("Total Expenses:", total)
+
+
+add_expense("Food", 500)
+add_expense("Travel", 300)
+add_expense("Shopping", 1000)
+
+show_expenses()
