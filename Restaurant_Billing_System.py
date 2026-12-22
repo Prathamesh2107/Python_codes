@@ -1,8 +1,8 @@
 menu = {
-    "Pizza": 250,
+    "Pizza": 350,
     "Burger": 120,
-    "Pasta": 180,
-    "Coffee": 80
+    "Pasta": 100,
+    "Coffee":110
 }
 
 order = {
