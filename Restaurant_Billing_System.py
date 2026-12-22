@@ -6,9 +6,9 @@ menu = {
 }
 
 order = {
-    "Pizza": 2,
-    "Burger": 1,
-    "Coffee": 2
+    "Pizza": 4,
+    "Burger": 2,
+    "Coffee": 4
 }
 
 total = 0
