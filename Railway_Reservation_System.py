@@ -1,4 +1,4 @@
-available_seats = 5
+available_seats = 6
 
 def book_ticket(name):
 
@@ -16,3 +16,4 @@ def book_ticket(name):
 book_ticket("Rahul")
 book_ticket("Amit")
 book_ticket("Priya")
+book_ticket("Vrushab")
