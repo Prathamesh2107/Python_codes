@@ -1,4 +1,4 @@
-available_seats = 6
+available_seats = 3
 
 def book_ticket(name):
 
