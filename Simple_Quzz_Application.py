@@ -1,0 +1,19 @@
+questions = {
+    "What is the capital of India?": "delhi",
+    "Which language is used for Python programming?": "python",
+    "What is 10 * 5?": "50"
+}
+
+score = 0
+
+for question, answer in questions.items():
+
+    user_answer = input(question + " ")
+
+    if user_answer.lower() == answer:
+        print("Correct!")
+        score += 1
+    else:
+        print("Incorrect!")
+
+print("\nFinal Score:", score, "/", len(questions))
