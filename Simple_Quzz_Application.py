@@ -5,7 +5,8 @@ questions = {
     "Which language is use for java programming?": "java",
     "Name of the scientist who developed Linux?": "linus torvalds",
     "what is the capital of Maharashtra?": "Mumbai",
-    "when the linux was developed?": "1991"
+    "when the linux was developed?": "1991",
+    "what is the full form of RAM?": "Random Access Memory"
 }
 
 score = 0
