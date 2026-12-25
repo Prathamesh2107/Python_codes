@@ -4,7 +4,8 @@ questions = {
     "What is 10 * 5?": "50",
     "Which language is use for java programming?": "java",
     "Name of the scientist who developed Linux?": "linus torvalds",
-    "what is the capital of Maharashtra?": "Mumbai"
+    "what is the capital of Maharashtra?": "Mumbai",
+    "when the linux was developed?": "1991"
 }
 
 score = 0
