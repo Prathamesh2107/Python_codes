@@ -16,7 +16,7 @@ while True:
         break
 
     elif guess < secret_number:
-        print("Too Low! Try Again")
+        print("Too Low! Please Try Again")
 
     else:
         print("Too High! PleaseTry Again")
