@@ -19,4 +19,4 @@ while True:
         print("Too Low! Try Again")
 
     else:
-        print("Too High! Try Again")
+        print("Too High! PleaseTry Again")
