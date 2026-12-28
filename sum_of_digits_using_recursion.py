@@ -6,6 +6,6 @@ def sum_digits(number):
     return number % 10 + sum_digits(number // 10)
 
 
-number = 12345689966
+number = 1234567895567
 
 print("Sum of Digits:", sum_digits(number))
