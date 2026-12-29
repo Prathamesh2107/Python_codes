@@ -1,6 +1,6 @@
 employees = [
     "Rahul",
-    "Amit",
+    "Pratham",
     "Priya",
     "Sneha"
 ]
