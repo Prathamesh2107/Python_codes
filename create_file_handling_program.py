@@ -2,7 +2,8 @@ employees = [
     "Rahul",
     "Pratham",
     "Priya",
-    "Sneha"
+    "Sneha",
+    "Gaurav"
 ]
 
 with open("employees.txt", "w") as file:
