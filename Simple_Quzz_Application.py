@@ -3,8 +3,7 @@ questions = {
     "Which language is used for Python programming?": "python",
     "What is 10 * 5?": "50",
     "Which language is use for java programming?": "java",
-    "full form of CPU?": "Central Processing Unit",
-    "what is the full form of ROM?": "Read Only Memory"
+    "full form of CPU?": "Central Processing Unit"
 }
 
 score = 0
